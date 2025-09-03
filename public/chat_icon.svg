@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 300 200" aria-labelledby="title" role="img">
+  <title>Chat dialog bubbles</title>
+
+  <!-- Back bubble (darker blue) -->
+  <rect x="100" y="10" width="170" height="110" rx="18" ry="18" fill="#0B63C9"/>
+
+  <!-- Front bubble body (bright blue) -->
+  <rect x="30" y="45" width="200" height="110" rx="22" ry="22" fill="#0EA5FF"/>
+
+  <!-- Front bubble tail (triangle) -->
+  <path d="M110 155 L95 185 L125 152 Z" fill="#0EA5FF"/>
+
+  <!-- Three white text lines (rounded) -->
+  <rect x="60"  y="70" width="120" height="10" rx="6" fill="#FFFFFF"/>
+  <rect x="60"  y="95" width="150" height="10" rx="6" fill="#FFFFFF"/>
+  <rect x="60"  y="120" width="120" height="10" rx="6" fill="#FFFFFF"/>
+
+  <!-- small subtle overlap shadow where front bubble overlaps back (optional) -->
+  <rect x="30" y="45" width="200" height="8" rx="22" ry="22" fill="#0B8EFF" opacity="0.06"/>
+</svg>
